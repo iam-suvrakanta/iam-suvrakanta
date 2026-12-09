@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hey, I'm Suvrakanta.
 
-<!--
-**iam-suvrakanta/iam-suvrakanta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Figure things out. Build useful things.**
 
-Here are some ideas to get you started:
+I’m an independent builder exploring AI, research, and first-principles thinking. I like taking messy questions apart, finding what actually matters, and turning the answers into something useful.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### How I work
+
+- Start with the problem, not the technology.
+- Separate facts from assumptions.
+- Ask better questions and test small ideas.
+- Share what works, including what didn’t.
+
+### My workshop
+
+I'm starting a new collection of experiments, practical thinking tools, and open-source projects here.
+
+*Always learning. Always building.*
