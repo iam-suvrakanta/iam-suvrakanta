@@ -13,6 +13,7 @@ I’m an independent builder exploring AI, research, and first-principles thinki
 
 ### My workshop
 
-I'm starting a new collection of experiments, practical thinking tools, and open-source projects here.
+- [ThinkKit](https://github.com/iam-suvrakanta/thinkkit) — a practical field guide for figuring things out.
+- [Portfolio](https://iam-suvrakanta.github.io/) — my public workshop of projects and ideas.
 
 *Always learning. Always building.*
